@@ -1,0 +1,1 @@
+**Hello! This is the Discord World Cup Wiki. Discord World Cup is hosted annually, one Discord Community can win it, and one country, **
